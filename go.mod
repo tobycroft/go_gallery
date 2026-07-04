@@ -1,6 +1,6 @@
 module main.go
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/Unknwon/goconfig v1.0.0
@@ -19,7 +19,6 @@ require (
 	github.com/tobycroft/gorose-pro v1.11.7
 	github.com/wechatpay-apiv3/wechatpay-go v0.2.17
 	golang.org/x/net v0.12.0
-
 )
 
 require (
@@ -50,9 +49,9 @@ require (
 	github.com/ugorji/go/codec v1.2.11 // indirect
 	golang.org/x/arch v0.4.0 // indirect
 	golang.org/x/crypto v0.11.0 // indirect
-	golang.org/x/image v0.9.0 // indirect
+	golang.org/x/image v0.41.0 // indirect
 	golang.org/x/sys v0.10.0 // indirect
-	golang.org/x/text v0.11.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	google.golang.org/protobuf v1.31.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
